@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "title": "Dr. Ananya Rao | Associate Professor",
+    "description": "Teaching, research and publications of Dr. Ananya Rao.",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#1e40af",
+    "accent": "#f59e0b",
+    "background": "light",
+    "font": "modern",
+    "layout": "classic",
+    "rounded": true,
+    "effect3d": "none",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Dr. Ananya Rao",
+    "role": "Associate Professor, Computer Science",
+    "institution": "Your College Name",
+    "tagline": "I teach data structures and machine learning, and I help students turn ideas into working projects.",
+    "photo": "",
+    "email": "ananya.rao@example.edu",
+    "phone": "",
+    "location": "Bengaluru, India",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "I have 14 years of teaching experience in undergraduate and postgraduate management science. My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
+      "items": []
+    },
+    {
+      "id": "research",
+      "type": "tags",
+      "title": "Research Interests",
+      "visible": true,
+      "body": "Research in Finance Management, Economics, Marketing and Brand Management.",
+      "items": [
+        "Machine Learning",
+        "AI in Education",
+        "Natural Language Processing",
+        "Learning Analytics"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Assistant Professor",
+          "subtitle": "G H Raisoni College of Engineering and Management",
+          "period": "Auto 2023 - Present",
+          "description": "Economics, Finance and Marketing Management"
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "SSBT's College of Engineering and Technology, Jalgaon",
+          "period": "2012 - 2023",
+          "description": "Taught economics, marketing and finance management. Entrepreneurship and Project Management."
+        },
+        {
+          "title": "Accounts Officer",
+          "subtitle": "Jain Irrigation Systems Ltd. Jalgaon",
+          "period": "2009 to 20212",
+          "description": "Team Leader: Bank Reconcilation, and Bank Accounting\n"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Ph.D. in Management Science",
+          "subtitle": "Kavayatri Bahinabai Chaudhary North Maharashtra University, Jalgaon",
+          "period": "2021",
+          "description": "A comparative study of brand equity and financial performance of the automobile firms listed in NSE India."
+        },
+        {
+          "title": "MBA in Finance Management",
+          "subtitle": "North Maharashtra University, Jalgaon",
+          "period": "2009",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "courses",
+      "type": "cards",
+      "title": "Courses I Teach",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Managerial Economics",
+          "description": "Supervised and unsupervised learning with weekly Lectures.",
+          "link": "",
+          "tags": [
+            "MBA Semester 1"
+          ]
+        },
+        {
+          "title": "Cases in Financial Management",
+          "description": "Case study method of teaching for varaing topics of financial management like capital budgeting, capital structure, marginal costing etc. ",
+          "link": "",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Publications",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Digital Transformation and Market Microstructure: Analyzing the Impact of Algorithmic Trading on National Stock Exchange of India Price Discovery Mechanisms Through Complex Systems Theory.",
+          "subtitle": "Northeast Journal of Complex Systems (NEJCS)",
+          "year": "2026",
+          "link": ""
+        },
+        {
+          "title": "Predicting Student Drop-out with Learning Analytics",
+          "subtitle": "Journal of Educational Technology",
+          "year": "2022",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "highlights",
+      "type": "stats",
+      "title": "Highlights",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "value": "12+",
+          "label": "Years teaching"
+        },
+        {
+          "value": "1500+",
+          "label": "Students taught"
+        },
+        {
+          "value": "15",
+          "label": "Research papers"
+        },
+        {
+          "value": "40",
+          "label": "Projects guided"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": []
+    }
+  ]
+}

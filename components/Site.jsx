@@ -128,6 +128,18 @@ function SectionBody({ s, p }) {
               <article className="card" key={i}>
                 <h3>{it.link ? <Link href={it.link}>{it.title}</Link> : it.title}</h3>
                 {it.description && <p>{it.description}</p>}
+                {it.pedagogy && (
+                  <div className="card-detail">
+                    <span>Innovative pedagogy</span>
+                    <p>{it.pedagogy}</p>
+                  </div>
+                )}
+                {it.outcome && (
+                  <div className="card-detail">
+                    <span>Learning outcome</span>
+                    <p>{it.outcome}</p>
+                  </div>
+                )}
                 {Array.isArray(it.tags) && it.tags.length > 0 && (
                   <ul className="tags small">
                     {it.tags.map((t, j) => (

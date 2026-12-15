@@ -111,11 +111,13 @@
       "type": "cards",
       "title": "Courses I Teach",
       "visible": true,
-      "body": "",
+      "body": "My teaching combines conceptual depth with active learning, enabling students to analyse real-world decisions, collaborate effectively, and apply management principles with confidence.",
       "items": [
         {
           "title": "Managerial Economics",
-          "description": "Supervised and unsupervised learning with weekly Lectures.",
+          "description": "Builds analytical foundations for interpreting market behaviour, resource allocation, and business decisions.",
+          "pedagogy": "Interactive lectures, economic problem-solving, live market examples, and applied decision simulations.",
+          "outcome": "Students learn to evaluate alternatives, assess opportunity costs, and justify managerial decisions using economic reasoning.",
           "link": "",
           "tags": [
             "MBA Semester 1"
@@ -123,9 +125,15 @@
         },
         {
           "title": "Cases in Financial Management",
-          "description": "Case study method of teaching for varaing topics of financial management like capital budgeting, capital structure, marginal costing etc. ",
+          "description": "Connects financial theory with practical decisions across capital budgeting, capital structure, and cost management.",
+          "pedagogy": "Case-led discussions, financial modelling exercises, team presentations, and structured peer debate.",
+          "outcome": "Students develop the ability to analyse financial data, defend investment choices, and communicate recommendations professionally.",
           "link": "",
-          "tags": []
+          "tags": [
+            "Case-Based Learning",
+            "Financial Analysis",
+            "Decision Making"
+          ]
         }
       ]
     },
